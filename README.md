@@ -66,6 +66,8 @@ features from concept to production in collaborative, distributed team environme
 
 ## 🌐 Socials
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-blueviolet?logo=vercel&logoColor=white)](https://ritik-portfolio-seven.vercel.app/)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ritik--varankar-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ritik-varankar-732063212/)
 
 [![Email](https://img.shields.io/badge/Email-Contact-red?logo=gmail&logoColor=white)](mailto:ritikvarankar2000@gmail.com)
