@@ -1,27 +1,73 @@
-# 💫 About Me:
-🔭 I’m currently working on: Scalable full-stack applications and high-performance real-time monitoring systems that process live RTSP CCTV streams. <br>👯 I’m looking to collaborate on: Innovative web and cross-platform mobile applications using React, Next.js, and Angular. <br>🤝 I’m looking for help with: Optimizing heavy real-time data pipelines and expanding my knowledge of advanced AWS cloud architecture. <br>🌱 I’m currently learning: Deeper integrations involving Python and computer vision datasets for real-time threat detection and alerts. <br>💬 Ask me about: Building scalable RESTful APIs, complex frontend state management, and creating responsive UI dashboards. <br>⚡ Fun fact: I won 1st prize at the Technova Event in 2019!
+# 💫 About Me
 
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)]([https://linkedin.com/in/Ritik Varankar](https://www.linkedin.com/in/ritik-varankar-732063212/)) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ritikvarankar2000@gmail.com) 
-
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ritikVarankar&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=ritikVarankar&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ritikVarankar&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=ritikVarankar&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=ritikVarankar&limit=5&theme=dark&combine_all_yearly_contributions=true)
+Full Stack Developer with 5+ years of experience building scalable web and mobile applications using React,
+Next.js, Angular, and React Native, complemented by hands-on backend development with Node.js, Express.js,
+ASP.NET Web API, SQL, and MongoDB. Proven ability to design, develop, and deliver end-to-end solutions, with
+strong expertise in API integration, system performance, and scalable architecture. Experienced in owning
+features from concept to production in collaborative, distributed team environments
 
 ---
-[![](https://visitcount.itsvg.in/api?id=ritikVarankar&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🛠️ Tech Stack
+
+### 🚀 Frontend
+- React (TypeScript)
+- Next.js
+- Angular
+- React Native
+- Tailwind CSS
+- Material UI
+- Bootstrap
+- HTML, CSS, JavaScript
+
+### ⚙️ Backend
+- Node.js
+- Express.js
+- ASP.NET Web API
+- RESTful API Development
+- Python
+
+### 🗄️ Databases
+- SQL
+- MongoDB
+- PostgreSQL
+
+### 🔄 State Management
+- Redux
+- Zustand
+- Context API
+- React Query
+- NgRx
+
+### ☁️ Cloud & DevOps
+- AWS (Lambda, EC2)
+- IIS Server
+- Git & GitHub
+- Bitbucket
+- CI/CD Workflows
+
+---
+
+## 💼 Professional Experience
+
+**Software Developer**  
+*Adept Information Services Pvt. Ltd.*  
+📅 Aug 2022 - Present  
+
+**React Developer**  
+*Lotus Intelligent Systems*  
+📅 Jun 2022 - Jul 2022  
+
+**Associate Member of Technical Staff**  
+*Udgama Software Pvt. Ltd.*  
+📅 Jun 2021 - May 2022  
+
+---
+
+## 🌐 Socials
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ritik--varankar-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ritik-varankar-732063212/)
+
+[![Email](https://img.shields.io/badge/Email-Contact-red?logo=gmail&logoColor=white)](mailto:ritikvarankar2000@gmail.com)
+
+---
